@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c4d361d7-8e1c-4254-bb86-f307b0727c73" name="Changes" comment="" />
+    <list default="true" id="c4d361d7-8e1c-4254-bb86-f307b0727c73" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -16,6 +18,14 @@
         <option value="Python Script" />
       </list>
     </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/expertSituationAssessment_expert/多次态势评估测试.py" root0="FORCE_HIGHLIGHTING" />
@@ -31,50 +41,51 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Python.16ceshi.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Aircombat (1).executor&quot;: &quot;Debug&quot;,
-    &quot;Python.Aircombat.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ExpertVsExpert (1).executor&quot;: &quot;Debug&quot;,
-    &quot;Python.LIanhe (1).executor&quot;: &quot;Run&quot;,
-    &quot;Python.LIanhe.executor&quot;: &quot;Debug&quot;,
-    &quot;Python.bigandsmall.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ceshi27.executor&quot;: &quot;Run&quot;,
-    &quot;Python.draw.executor&quot;: &quot;Run&quot;,
-    &quot;Python.expertSituationAssessment_expert.executor&quot;: &quot;Run&quot;,
-    &quot;Python.jupyter.executor&quot;: &quot;Run&quot;,
-    &quot;Python.jupyter2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.jupyter70.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lianxi.executor&quot;: &quot;Run&quot;,
-    &quot;Python.main.executor&quot;: &quot;Run&quot;,
-    &quot;Python.models.executor&quot;: &quot;Run&quot;,
-    &quot;Python.plot (1).executor&quot;: &quot;Run&quot;,
-    &quot;Python.plot (2).executor&quot;: &quot;Run&quot;,
-    &quot;Python.plot.executor&quot;: &quot;Run&quot;,
-    &quot;Python.shujuchuli1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.test (1).executor&quot;: &quot;Run&quot;,
-    &quot;Python.test.executor&quot;: &quot;Debug&quot;,
-    &quot;Python.train.executor&quot;: &quot;Run&quot;,
-    &quot;Python.trajectories.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ttest.executor&quot;: &quot;Run&quot;,
-    &quot;Python.tttest.executor&quot;: &quot;Run&quot;,
-    &quot;Python.单次态势评估测试 (1).executor&quot;: &quot;Run&quot;,
-    &quot;Python.多次态势评估测试.executor&quot;: &quot;Run&quot;,
-    &quot;Python.态势评估测试.executor&quot;: &quot;Run&quot;,
-    &quot;Python.态势预测点为什么多于轨迹点.executor&quot;: &quot;Debug&quot;,
-    &quot;Python.练习.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/study_case/RLandMissileV2&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.ide.settings.notifications&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.16ceshi.executor": "Run",
+    "Python.Aircombat (1).executor": "Debug",
+    "Python.Aircombat.executor": "Run",
+    "Python.ExpertVsExpert (1).executor": "Debug",
+    "Python.LIanhe (1).executor": "Run",
+    "Python.LIanhe.executor": "Debug",
+    "Python.bigandsmall.executor": "Run",
+    "Python.ceshi27.executor": "Run",
+    "Python.draw.executor": "Run",
+    "Python.expertSituationAssessment_expert.executor": "Run",
+    "Python.jupyter.executor": "Run",
+    "Python.jupyter2.executor": "Run",
+    "Python.jupyter70.executor": "Run",
+    "Python.lianxi.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.models.executor": "Run",
+    "Python.plot (1).executor": "Run",
+    "Python.plot (2).executor": "Run",
+    "Python.plot.executor": "Run",
+    "Python.shujuchuli1.executor": "Run",
+    "Python.test (1).executor": "Run",
+    "Python.test.executor": "Debug",
+    "Python.train.executor": "Run",
+    "Python.trajectories.executor": "Run",
+    "Python.ttest.executor": "Run",
+    "Python.tttest.executor": "Run",
+    "Python.单次态势评估测试 (1).executor": "Run",
+    "Python.多次态势评估测试.executor": "Run",
+    "Python.态势评估测试.executor": "Run",
+    "Python.态势预测点为什么多于轨迹点.executor": "Debug",
+    "Python.练习.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "junyu",
+    "last_opened_file_path": "D:/AirCombat master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "reference.settings.ide.settings.notifications",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="D:\study_case\RLandMissileV2" />
@@ -386,11 +397,24 @@
       <workItem from="1761103277548" duration="34675000" />
       <workItem from="1762225529113" duration="2859000" />
       <workItem from="1763091627627" duration="584000" />
+      <workItem from="1763092264620" duration="1728000" />
+      <workItem from="1763345949129" duration="2663000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
